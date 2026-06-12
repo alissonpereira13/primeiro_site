@@ -1,11 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Plantio com Palha no Campo</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <header>
+        <div class="container">
+            <h1>Cultivo Sustentável</h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner">
+        <div class="banner-text">
+            <h2>Plantio com Palha no Campo</h2>
+            <p>Protegendo o solo, economizando água e aumentando a produtividade da sua lavoura.</p>
+            <a href="#sobre" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container section">
+        <h2>O que é o Plantio com Palha?</h2>
+        <p>O plantio sobre a palha (ou cobertura morta) é uma técnica agrícola fundamental para o <strong>Sistema de Plantio Direto (SPD)</strong>. Em vez de arar o solo e deixá-lo exposto, os resíduos da colheita anterior (como palha de milho, trigo ou braquiária) são mantidos na superfície. A nova cultura é semeada diretamente sob essa camada protetora.</p>
+    </section>
+
+    <section id="beneficios" class="bg-light section">
+        <div class="container">
+            <h2>Principais Benefícios</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Preservação da Umidade</h3>
+                    <p>A palha age como uma barreira física, reduzindo a evaporação da água e mantendo o solo úmido por mais tempo.</p>
+                </div>
+                <div class="card">
+                    <h3>Controle de Erosão</h3>
+                    <p>Protege o solo contra o impacto direto da chuva e do vento, impedindo que os nutrientes sejam levados embora.</p>
+                </div>
+                <div class="card">
+                    <h3>Controle de Pragas</h3>
+                    <p>Dificulta a germinação de plantas daninhas, reduzindo a necessidade de uso de herbicidas químicos.</p>
+                </div>
+            </div>
+
+            <div class="interativo">
+                <h3>Calculadora de Economia de Água</h3>
+                <p>Veja quanta água você pode economizar por hectare usando a cobertura de palha:</p>
+                <button id="btn-calcular" class="btn">Calcular Economia Estimada</button>
+                <p id="resultado-calculo" class="escondido"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="container">
+            <p>&copy; 2026 Consciência No Campo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
